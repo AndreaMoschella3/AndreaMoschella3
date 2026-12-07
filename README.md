@@ -1,129 +1,27 @@
-# 👋 Ciao, sono Andrea
+Ciao, sono Andrea 👋
 
-```java
-while(alive){
-    code();
-    learn();
-    improve();
-}
-```
+Studente all'ultimo anno di Informatica, con l'obiettivo di specializzarmi come AI Engineer tramite un percorso ITS.
 
-## 🚀 Chi sono
+Attualmente sto concentrando tutte le mie energie su Python applicato all'Intelligenza Artificiale, costruendo basi solide un progetto alla volta.
 
-🎓 Studente di informatica al 4° anno
-💻 Appassionato di sviluppo software, backend e AI
-🌱 Attualmente sto approfondendo **Spring Boot**
-⚡ Sempre disponibile a mettermi in gioco e imparare nuove tecnologie
+💡 Il mio motto
 
----
+while alive:
+    learn
+    build
+    push
 
-# 🧠 Tech Stack
 
-### Linguaggi & Tecnologie
+🛠 Conoscenze & Tecnologie
 
-<p align="center">
+Focus principale: Python
 
-<img src="https://skillicons.dev/icons?i=java,spring,cpp,html,css,mysql" />
+Altri linguaggi: C++, Java, JavaScript, HTML5, CSS3
 
-</p>
+Strumenti: Git, GitHub
 
----
+📫 Contatti
 
-### AI & Automation
+Non sto cercando attivamente, ma sono sempre aperto a progetti interessanti, collaborazioni o nuove proposte.
 
-<p align="center">
-
-<img src="https://cdn.simpleicons.org/openai/white" height="50" />
-<img src="https://cdn.simpleicons.org/n8n/ea4b71" height="50" />
-
-</p>
-
----
-
-# 📌 Progetti in evidenza
-
-## 🔹 TheBookHaven
-
-📚 Backend REST API per la gestione di una libreria digitale.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
-</p>
-
-### ⚡ Stack
-- Java 21
-- Spring Boot 3
-- Spring Data JPA
-- H2 Database
-- Swagger/OpenAPI
-- Maven
-
-### 🚀 Funzionalità
-- CRUD autori
-- CRUD libri
-- ricerca libri per titolo
-- validazione input
-- gestione errori centralizzata
-- documentazione API con Swagger UI
-
-🔗 Repository:  
-[TheBookHaven](https://github.com/AndreaMoschella3/TheBookHaven)
-
----
-
-## 🔹 expense-management-AI
-
-📍 Sistema CLI che converte input in linguaggio naturale in query SQL tramite Ollama locale (`llama3.2:3b`) ed esegue operazioni su MySQL
-
-🛠 Tech: `Java`, `Ollama`, `MySQL`, `HttpClient`, `Jackson`
-
-🔗 Repository:
-[expense-management-AI](https://github.com/AndreaMoschella3/expense-management-AI?utm_source=chatgpt.com)
-
----
-
-## 🔹 NutriceEngine
-
-📍 Calcolatore giornaliero di macronutrienti basato su BMR e TDEE
-
-🛠 Tech: `Java`
-
-🔗 Repository:
-[NutriceEngine](https://github.com/AndreaMoschella3/NutriceEngine?utm_source=chatgpt.com)
-
----
-
-## 🔹 GymDB
-
-📍 Database relazionale per la gestione di una palestra
-
-🛠 Tech: `MySQL`
-
-🔗 Repository:
-[GymDB](https://github.com/AndreaMoschella3/GymDB?utm_source=chatgpt.com)
-
----
-
-# 🔥 Attualmente
-
-```txt
-☕ Sto studiando Spring Boot
-🧠 Sperimentando con AI locali e automazioni
-🏗️ Costruendo progetti per migliorare ogni giorno
-```
-
----
-
-# 📫 Contatti
-
-📧 Se vuoi collaborare o parlare di progetti/software:
-
-* GitHub: [AndreaMoschella3](https://github.com/AndreaMoschella3?utm_source=chatgpt.com)
-
----
-
-<p align="center">
-
-### “Build. Break. Learn. Repeat.”
-
-</p>
+Email: andreamoschella2008@gmail.com
