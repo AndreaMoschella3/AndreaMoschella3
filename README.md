@@ -46,7 +46,7 @@ while not goal_achieved:
 ### 🎯 Focus attuale
 
 - Python per l'intelligenza artificiale
-- Artificial Intelligence & Machine Learning
+- Artificial Intelligence
 - Software Engineering
 - Sviluppo di progetti personali
 - Apprendimento continuo e nuove tecnologie
