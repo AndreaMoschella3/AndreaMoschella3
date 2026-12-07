@@ -58,5 +58,5 @@ while not goal_achieved:
 ---
 
 <p align="center">
-  <i>Never stop learning. Never stop building.</i>
+  <i>Never stop..</i>
 </p>
